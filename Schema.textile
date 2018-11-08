@@ -1,10 +1,11 @@
-| Variable        | Type       | Null? |
-|-----------------|------------|-------|
-| fname           | string     | false |
-| lname           | string     | false |
-| username        | string     | false |
-| password_digest | string     | false |
-|                 | timestamps | false |
+| Users           |              |       |
+|-----------------|--------------|-------|
+|                 |              |       |
+| fname           | string       | false |
+| lname           | string       | false |
+| username        | string       | false |
+| password_digest | string       | false |
+|                 | t.timestamps | false |
 
 `   create_table "teams", force: :cascade do |t|`
 `     t.string "team_name"`
