@@ -1,11 +1,10 @@
-`  create_table "user", force: :cascade do |t|`
-`      t.string "fname"`
-`      t.string "lname"`
-`      t.string "username"`
-`      t.string "password_digest"`
-`      t.datetime "created_at", null: false`
-`      t.datetime "updated_at", null: false`
-`    end`
+| Variable        | Type       | Null? |
+|-----------------|------------|-------|
+| fname           | string     | false |
+| lname           | string     | false |
+| username        | string     | false |
+| password_digest | string     | false |
+|                 | timestamps | false |
 
 `   create_table "teams", force: :cascade do |t|`
 `     t.string "team_name"`
