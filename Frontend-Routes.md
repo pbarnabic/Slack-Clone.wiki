@@ -1,4 +1,4 @@
-Our components are organized as follows:
+## Our components are organized as follows:
 
 * Root
    * App
@@ -7,7 +7,7 @@ Our components are organized as follows:
    * Sidebar
 
 
-Main Content
+### Main Content
 
 * ./
   * Homepage
@@ -39,12 +39,12 @@ Main Content
   * ProfileComponent
 
 
-Sidebar
+### Sidebar
 
 * ./profile_settings
   * EditUserComponent
 
-NavBar
+### NavBar
 
 * ./stars
   * MessagesComponent x s
