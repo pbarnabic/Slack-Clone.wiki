@@ -1,4 +1,4 @@
-## Our components are organized as follows:
+## The components are organized as follows:
 
 * Root
    * App
