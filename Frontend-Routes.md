@@ -3,9 +3,8 @@
 * Root
    * App
    * NavBar
-   * (main component goes here)
    * Sidebar
-
+   * (main component goes here)
 
 ### Main Content
 
