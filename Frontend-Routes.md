@@ -10,47 +10,47 @@ Our components are organized as follows:
 Main Content
 
 * ./
-* * Homepage
+  * Homepage
 
 * ./signup
-* * CreateUserForm
+  * CreateUserForm
 
 * ./signin
-* * CreateSessionForm
+  * CreateSessionForm
 
 * ./messages/channel/id
-* * MessageComponent 	x n
-* * Message Form
+  * MessageComponent 	x n
+  * Message Form
 
 * ./messages/user/id
-* * MessagesComponent x m
-* * MessageForm
+  * MessagesComponent x m
+  * MessageForm
 
 * /.messages/threads/:id
 
-* * MessagesComponent x x
-* * ReplyForm 
+  * MessagesComponent x x
+  * ReplyForm 
 
 * /.messages/threads
-* * MessagesComponent x y
-* * ReplyForm x NumOfThreads
+  * MessagesComponent x y
+  * ReplyForm x NumOfThreads
 
 * ./user/id
-* * ProfileComponent
+  * ProfileComponent
 
 
 Sidebar
 
 * ./profile_settings
-* * EditUserComponent
+  * EditUserComponent
 
 NavBar
 
 * ./stars
-* * MessagesComponent x s
+  * MessagesComponent x s
 
 * ./messages/channel/id/details
-* * ChannelDetailsComponent
+  * ChannelDetailsComponent
 
 
 
