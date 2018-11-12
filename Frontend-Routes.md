@@ -1,10 +1,10 @@
 Our components are organized as follows:
 
-Root
- * App
- * NavBar
- * (main component goes here)
- * Sidebar
+* Root
+*  * App
+*  * NavBar
+*  * (main component goes here)
+*  * Sidebar
 
 
 Main Content
