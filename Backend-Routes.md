@@ -21,12 +21,12 @@
 * PATCH /api/channel_messages/:id - edits a particular message
 * POST /api/channel_messages - creates a new message
 
-## channel
+### channel
 * GET /api/channels/:id - gets a particular channel
 * PATCH /api/channels/:id - updates a particular channel
 * POST /api/channel - creates a new channel
 
-## direct_message_conversation
+### direct_message_conversation
 * GET /api/convos/:id - gets a particular Conversation
 * POST /api/convos - creates a new Conversation
 * DELETE /api/convos/:id - deletes a particular Conversation
